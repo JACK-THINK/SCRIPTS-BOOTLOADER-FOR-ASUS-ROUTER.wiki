@@ -1,1 +1,1 @@
-Welcome to the ASUSWRT-and-ASUS_MERLIN-Self-Starting-Scripts wiki!
+Welcome to SCRIPTS-BOOTLOADER-FOR-ASUS-ROUTER wiki!
