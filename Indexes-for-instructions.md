@@ -29,7 +29,7 @@ Password: `dgqz`
 
 2. If the values accord with the ones listed in the table above, then remove suffix `.appimage` from the name of each file.
 
-3. Uncompress the group of zip files.
+3. Uncompress the group of zip files using 7-Zip.
 
 4. Calculate md5 value for what you get and if the value accords with the one listed in the table above, step forward.
 
