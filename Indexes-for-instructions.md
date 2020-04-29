@@ -2,6 +2,37 @@
 
 [How to use](https://github.com/JACK-THINK/SCRIPTS-BOOTLOADER-FOR-ASUS-ROUTER/blob/master/How_to_Use_en-US.md)
 
+## Installation (Offline)
+
+Download Link: https://www.lanzous.com/b00zg8m8f
+
+Password: `dgqz`
+
+|File Name                                                       |MD5                               |
+| -------------------------------------------------------------- | -------------------------------- |
+|`SCRIPTS-BOOTLOADER-FOR-ASUS-ROUTER_v17.0&17.0.tar.gz`          |`b26d028c821b957c4e9889cf3373fccb`|
+
+## Upgrade (Offline)
+
+Download Link: https://www.lanzous.com/b00zg8m8f
+
+Password: `dgqz`
+
+|File Name                                                       |MD5                               |
+| -------------------------------------------------------------- | -------------------------------- |
+|`SCRIPTS-BOOTLOADER-FOR-ASUS-ROUTER_v17.0&17.0.tar.gz`          |`b26d028c821b957c4e9889cf3373fccb`|
+|`SCRIPTS-BOOTLOADER-FOR-ASUS-ROUTER_v17.0&17.0.zip.001.appimage`|`d3bee1e92758be057c4f1e13e7f167d4`|
+|`SCRIPTS-BOOTLOADER-FOR-ASUS-ROUTER_v17.0&17.0.zip.002.appimage`|`0e13c5e40f80a1bf3fc97eafb6480e8b`|
+|`SCRIPTS-BOOTLOADER-FOR-ASUS-ROUTER_v17.0&17.0.zip.003.appimage`|`e582e5712f8c8ebdd9b706d6b62ae6d9`|
+
+1. Download the three files with suffix `.appimage`, and calculate md5 value one by one.
+
+2. If the values accord with the ones listed in the table above, then remove suffix `.appimage` from the name of each file.
+
+3. Uncompress the group of zip files.
+
+4. Calculate md5 value for what you get and if the value accords with the one listed in the table above, step forward.
+
 ## Instructions for components of system
 
 1. [dependency](https://github.com/JACK-THINK/SCRIPTS-BOOTLOADER-FOR-ASUS-ROUTER/blob/master/script_bootloader/usr/dependency/README_en-US.md)
