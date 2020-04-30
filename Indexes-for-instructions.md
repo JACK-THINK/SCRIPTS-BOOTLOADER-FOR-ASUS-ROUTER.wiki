@@ -18,13 +18,27 @@ Download Link: https://ww.lanzous.com/b00zg9jqb
 
 Password: `8ard`
 
-1. Download the three files with suffix `.appimage`, and calculate md5 value one by one.
+1. Download the files with suffix `.appimage`, and calculate md5 value one by one.
 
-2. If the values accord with the ones listed in the table above, then remove suffix `.appimage` from the name of each file.
+2. If the values accord with the ones listed in `md5.txt`, then remove suffix `.appimage` from the name of each file.
 
 3. Uncompress the group of zip files using 7-Zip.
 
-4. Calculate md5 value for what you get and if the value accords with the one listed in the table above, step forward.
+4. Calculate md5 value for what you get and if the value accords with the one listed in `md5.txt`, step forward.
+
+## Entware repository (Offline)
+
+Download Link: https://not.available/since/package/is/too/big
+
+Password: `2333`
+
+1. According to the architecture of the CPU of the router, download the files with suffix `.appimage`, and calculate md5 value one by one.
+
+2. If the values accord with the ones listed in `md5.txt`, then remove suffix `.appimage` from the name of each file.
+
+3. Uncompress the group of zip files using 7-Zip.
+
+4. Calculate md5 value for what you get and if the value accords with the one listed in `md5.txt`, step forward.
 
 ## Instructions for components of system
 
