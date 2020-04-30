@@ -4,26 +4,19 @@
 
 ## Installation (Offline)
 
-Download Link: https://ww.lanzous.com/ic293yf
+Download Link: https://ww.lanzous.com/ic47rvg
 
-Password: `d7tz`
+Password: `bib6`
 
 | File Name                                                    | MD5                                |
 | ------------------------------------------------------------ | ---------------------------------- |
-| `SCRIPTS-BOOTLOADER-FOR-ASUS-ROUTER_v17.0&17.0.tar.gz`       | `37a3c8aadfd71f24f93868c47a19e891` |
+| `SCRIPTS-BOOTLOADER-FOR-ASUS-ROUTER_v17.0&17.0.tar.gz`       | `fdbf1fba5e7bcd098c2f12d0b1840629` |
 
 ## Upgrade (Offline)
 
 Download Link: https://ww.lanzous.com/b00zg9jqb
 
 Password: `8ard`
-
-| File Name                                                    | MD5                                |
-| ------------------------------------------------------------ | ---------------------------------- |
-| `SCRIPTS-BOOTLOADER-FOR-ASUS-ROUTER_v17.0&17.0.001.appimage` | `2bdcfc241c0304e51b759fdede326b93` |
-| `SCRIPTS-BOOTLOADER-FOR-ASUS-ROUTER_v17.0&17.0.002.appimage` | `0e87a0385659f82786ec10cb4b050bad` |
-| `SCRIPTS-BOOTLOADER-FOR-ASUS-ROUTER_v17.0&17.0.003.appimage` | `90fe74951d5a3fbc14bfafba63754292` |
-| `SCRIPTS-BOOTLOADER-FOR-ASUS-ROUTER_v17.0&17.0.tar.gz`       | `b41c1f4d6f74aa5c197fc2ec4daff26b` |
 
 1. Download the three files with suffix `.appimage`, and calculate md5 value one by one.
 
