@@ -4,13 +4,13 @@
 
 ## Installation (Offline)
 
-Download Link: https://ww.lanzous.com/ic4f8ih
+Download Link: https://ww.lanzous.com/ic5euof
 
 Password: `bib6`
 
 | File Name                                             | MD5                                |
 | ----------------------------------------------------- | ---------------------------------- |
-| `SCRIPTS-BOOTLOADER-FOR-ASUS-ROUTER-17.0-17.0.tar.gz` | `170604355b1c3ffa0acba31b2a6cde69` |
+| `SCRIPTS-BOOTLOADER-FOR-ASUS-ROUTER-17.0-17.0.tar.gz` | `f8941a7cd9df009cda3734a9cf46ce9b` |
 
 ## Upgrade (Offline)
 
